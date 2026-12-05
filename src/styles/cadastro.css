@@ -1,0 +1,45 @@
+body {
+  display: flex;
+  min-height: 100vh;
+  background-color: #8b4a0e; 
+}
+
+.ilustracao-logo {
+  flex: 5;
+  position: relative;
+  margin: 0;          
+  overflow: hidden;
+}
+
+.ilustracao {
+  /*width: 100%;
+  height: 100%;
+  transform: rotate(10deg);
+  margin-bottom: 20px;
+  object-fit: cover;*/
+  position: absolute;
+  top: 0;
+  left: -6%;                   
+  width: 140%;                
+  max-width: none;         
+  height: 100%;
+  object-fit: cover;
+  object-position: left center;
+}
+
+.logo {
+  position: absolute;  
+  left: 6%;
+  bottom: 4%;
+  width: 20%;
+}
+
+main {
+    width: 598px;
+    flex: 3;
+    display: flex;
+    align-items: center;      
+    justify-content: center;
+    background-color: #fff;
+    border-radius: 30px 0 0 30px; 
+}
