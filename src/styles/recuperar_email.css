@@ -1,0 +1,171 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  display: flex;
+  min-height: 100vh;
+  background-color: #8b4a0e; 
+}
+
+.ilustracao-logo {
+  flex: 5;
+  position: relative;
+  /*margin: 0;*/         
+  overflow: hidden;
+}
+
+.ilustracao {
+  position: relative;
+  top: 5%;
+  transform: rotate(10deg);
+  left: 0%;            
+  width: 1000px;           
+  height: auto;
+}
+
+.logo {
+  position: absolute;  
+  left: 6%;
+  bottom: 4%;
+  width: 20%;
+}
+
+/* FORMULARIO */
+main {
+  display: flex;
+  flex: 3.5;
+  align-items: center;            
+  background-color: #fff;
+  border-radius: 30px 0 0 30px;
+}
+
+.cadastro-form {
+  flex: 1;         
+  padding: 2vh 0;                
+  /*padding: 40px 0;*/
+}
+
+.cadastro-form h1 {
+  margin: 0 40px clamp(16px, 5vh, 60px);    
+  text-align: center;
+  font-family: "DM Sans", sans-serif;
+  font-size: clamp(36px, 8vh, 64px);
+  font-weight: 700;
+  color: #F78520;
+}
+
+.cadastro-form > .formulario {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(10px, 2vh, 22px);
+  /*gap: 22px;*/     
+  margin: 0 88px;                             
+} 
+
+.grupo-form label {
+  display: block;
+  margin-bottom: 4px;
+  font-family: "DM Sans", sans-serif;
+  font-size: clamp(18px, 2.8vh, 24px);
+  /*font-size: 24px;*/
+  font-weight: 700;
+  line-height: 1.2;
+  color: #F78520;
+}
+
+.grupo-form input {
+  box-sizing: border-box;          
+  width: 100%;
+  /*height: clamp(34px, 5vh, 40px);*/
+  height: 40px;
+  padding: 0 20px;
+  border: 2px solid #F78520;
+  border-radius: 100px;
+  background-color: #fff;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  color: #F78520;
+}
+
+.grupo-form input::placeholder {
+  color: #F78520;
+  opacity: 1;                    
+}
+
+.botoes {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+  gap: 20px;
+}
+
+.botoes > a {
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  text-decoration: none;
+  color: #F78520;
+  border: 2px solid #F78520;
+  border-radius: 100px;
+  padding: 10px 20px 10px 20px;
+}
+
+.botoes > button {
+  height: 44px;                   
+  padding: 0 20px;                 
+  border: none;                    
+  border-radius: 100px;           
+  background-color: #F78520;
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+  body {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .ilustracao {   
+    width: auto;
+    height: auto;
+  }
+
+  .logo {
+    display: none;
+  }
+
+  main {
+    border-radius: 30px 30px 0 0;
+  }
+
+  .cadastro-form {
+    /* height: 600px; -> Caso precise de mais espaço(scrollar) */
+    padding: 24px 20px;  
+  }
+
+  .cadastro-form h1 {
+    margin: 20px 5px 20px;
+    text-align: start;
+    font-size: 40px;
+  }
+
+  .cadastro-form > .formulario {
+    margin: 0;
+                              
+  } 
+
+  .botoes {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 468px) {
+    .ilustracao {   
+        width: 600px;
+        height: auto;
+    }
+}
