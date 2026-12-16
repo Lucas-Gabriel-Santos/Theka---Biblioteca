@@ -4,12 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Recuperar Senha - Theka</title>
-  <link rel="stylesheet" href="style/cadastro.css" />
+  <link rel="stylesheet" href="src/styles/reset.css" />
+  <link rel="stylesheet" href="src/styles/recuperar_senha.css" />
 </head>
 
 <body>
-  <div class="esquerda">
-
     <figure class="ilustracao-logo">
       <img class="ilustracao" src="src/assets/MASCOTE.png" alt="Ilustração">
       <img class="logo" src="src/assets/LOGOTIPO COMPLETO.svg" alt="Theka"/>
@@ -19,19 +18,21 @@
         <section class="cadastro-form">
             <h1>Recuperar senha</h1>
 
-            <form>
+            <form class="formulario">
                 <div class="grupo-form">
-                    <label for="senha">Senha</label>
-                    <input type="password" id="senha" name="senha" class="input-formulario" placeholder="Digite sua senha" required/>
+                    <label for="senha">Nova senha</label>
+                    <input type="password" id="senha" name="senha" class="input-formulario" placeholder="Digite sua nova senha" required/>
                 </div>
 
                 <div class="grupo-form">
-                    <label for="confirmar-senha">Confirmar senha</label>
-                    <input type="password" id="confirmar-senha" name="confirmarSenha" class="input-formulario" placeholder="Repita sua senha" required/>
+                    <label for="confirmar-senha">Confirmar nova senha</label>
+                    <input type="password" id="confirmar-senha" name="confirmarSenha" class="input-formulario" placeholder="Repita sua nova senha" required/>
                 </div>
 
-                <a href="login.html">Voltar</a>
-                <button type="submit">Salvar</button>
+                <div class="botoes">
+                    <a href="login.html">Voltar</a>
+                    <button type="submit">Salvar</button>
+                </div>
             </form>
         </section>
     </main>
